@@ -5,8 +5,8 @@ export async function updateSession(request: NextRequest) {
   let supabaseResponse = NextResponse.next({ request })
 
   const supabase = createServerClient(
-    process.env.NEXT_PUBLIC_SUPABASE_URL!,
-    process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY!,
+    'https://yfkmulzkyfxtromiwikq.supabase.co',
+    'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6Inlma211bHpreWZ4dHJvbWl3aWtxIiwicm9sZSI6ImFub24iLCJpYXQiOjE3ODE2NTQ5MTUsImV4cCI6MjA5NzIzMDkxNX0.72n7WShOEojqdtyFqLl1iYM1V0NI03ffpJbH6hKXto8',
     {
       cookies: {
         getAll() {
